@@ -1,0 +1,7 @@
+[core]
+	excludesFile = ~/set_up/git/.gitignore
+[init]
+	defaultBranch = main
+[user]
+	name = Greg Cline
+	email = gregcline@fastmail.com

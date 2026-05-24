@@ -1,0 +1,23 @@
+return {
+  -- You can also add new plugins here as well:
+  -- Add plugins, the lazy syntax
+  -- "andweeb/presence.nvim",
+  -- {
+  --   "ray-x/lsp_signature.nvim",
+  --   event = "BufRead",
+  --   config = function()
+  --     require("lsp_signature").setup()
+  --   end,
+  -- },
+  "nvim-neotest/neotest-jest",
+  "folke/neodev.nvim",
+  { "Olical/conjure", ft = "racket" },
+  {
+    "tpope/vim-fugitive",
+    dependencies = {
+
+      "tpope/vim-rhubarb",
+    },
+    cmd = "GBrowse",
+  },
+}
